@@ -125,18 +125,18 @@
 
 * [argentlabs/argent-x](https://github.com/argentlabs/argent-x) ⭐ 640 | 🐛 96 | 🌐 TypeScript | 📅 2025-03-14
 * [eth-infinitism/bundler](https://github.com/eth-infinitism/bundler) ⭐ 400 | 🐛 18 | 🌐 TypeScript | 📅 2025-06-25
-* [safe-global/safe-core-sdk](https://github.com/safe-global/safe-core-sdk) ⭐ 331 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-01
-* [alchemyplatform/aa-sdk](https://github.com/alchemyplatform/aa-sdk) ⭐ 324 | 🐛 161 | 🌐 TypeScript | 📅 2026-12-01
+* [safe-global/safe-core-sdk](https://github.com/safe-global/safe-core-sdk) ⭐ 331 | 🐛 83 | 🌐 TypeScript | 📅 2026-12-23
+* [alchemyplatform/aa-sdk](https://github.com/alchemyplatform/aa-sdk) ⭐ 325 | 🐛 159 | 🌐 TypeScript | 📅 2026-12-05
 * [rdubois-crypto/FreshCryptoLib](https://github.com/rdubois-crypto/FreshCryptoLib) ⭐ 165 | 🐛 1 | 🌐 Solidity | 📅 2026-11-17
-* [etherspot/prime-sdk](https://github.com/etherspot/etherspot-prime-sdk) ⭐ 128 | 🐛 8 | 🌐 TypeScript | 📅 2026-01-22
-* [bcnmy/biconomy-client-sdk](https://github.com/bcnmy/biconomy-client-sdk) ⭐ 86 | 🐛 8 | 🌐 TypeScript | 📅 2024-10-11
-* [AmbireTech/signature-validator](https://github.com/AmbireTech/signature-validator/) ⭐ 68 | 🐛 1 | 🌐 Solidity | 📅 2025-09-12
-* [zerodevapp/sdk](https://github.com/zerodevapp/sdk) ⭐ 57 | 🐛 39 | 🌐 TypeScript | 📅 2026-12-01
+* [etherspot/prime-sdk](https://github.com/etherspot/etherspot-prime-sdk) ⭐ 127 | 🐛 8 | 🌐 TypeScript | 📅 2026-01-22
+* [bcnmy/biconomy-client-sdk](https://github.com/bcnmy/biconomy-client-sdk) ⭐ 86 | 🐛 7 | 🌐 TypeScript | 📅 2024-10-11
+* [AmbireTech/signature-validator](https://github.com/AmbireTech/signature-validator/) ⭐ 70 | 🐛 1 | 🌐 Solidity | 📅 2026-12-24
+* [zerodevapp/sdk](https://github.com/zerodevapp/sdk) ⭐ 57 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-01
 * [Braavos/efficient-secp256r1](https://github.com/myBraavos/efficient-secp256r1) ⭐ 23 | 🐛 1 | 🌐 Cairo | 📅 2023-08-28
 * [etherspot/modular-sdk](https://github.com/etherspot/etherspot-modular-sdk) ⭐ 22 | 🐛 9 | 🌐 TypeScript | 📅 2026-06-25
 * [0xpass/0xpass](https://github.com/0xpass/0xpass) ⭐ 17 | 🐛 0 | 📅 2024-03-04
 * [cupcakes-3/sdk](https://github.com/cupcakes-3/sdk) ⭐ 12 | 🐛 1 | 🌐 TypeScript | 📅 2022-09-25
-* [openfort-xyz/openfort-node](https://github.com/openfort-xyz/openfort-node) ⭐ 10 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01
+* [openfort-xyz/openfort-node](https://github.com/openfort-xyz/openfort-node) ⭐ 10 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-23
 * [porco-rosso-j/zksync-account-trade-limit](https://github.com/porco-rosso-j/zksync-account-trade-limit) ⭐ 8 | 🐛 0 | 🌐 TypeScript | 📅 2023-03-17
 * [web3well/easy-web3](https://github.com/web3well/easy-web3) ⭐ 6 | 🐛 0 | 🌐 TypeScript | 📅 2023-08-31
 * [AmbireTech/wallet-login-sdk](https://github.com/AmbireTech/wallet-login-sdk) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2025-01-30
@@ -151,21 +151,21 @@
 
 ### Smart Contracts (EVM)
 
-* [Safe](https://github.com/safe-global/safe-contracts/) ⭐ 2,194 | 🐛 37 | 🌐 TypeScript | 📅 2026-10-30
-* [Infinitism](https://github.com/eth-infinitism/account-abstraction) ⭐ 1,943 | 🐛 13 | 🌐 TypeScript | 📅 2026-01-25
+* [Safe](https://github.com/safe-global/safe-contracts/) ⭐ 2,203 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-23
+* [Infinitism](https://github.com/eth-infinitism/account-abstraction) ⭐ 1,947 | 🐛 12 | 🌐 TypeScript | 📅 2026-01-25
 * [Soul Wallet](https://github.com/proofofsoulprotocol/soul-wallet-contract) ⚠️ Archived
-* [ZeroDev (Kernel)](https://github.com/zerodevapp/kernel) ⭐ 261 | 🐛 3 | 🌐 Solidity | 📅 2026-10-05
-* [Ambire Wallet](https://github.com/AmbireTech/wallet/tree/development/contracts) ⭐ 245 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-02
+* [ZeroDev (Kernel)](https://github.com/zerodevapp/kernel) ⭐ 263 | 🐛 4 | 🌐 Solidity | 📅 2026-12-05
+* [Ambire Wallet](https://github.com/AmbireTech/wallet/tree/development/contracts) ⭐ 249 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-29
 * [BLS Wallet](https://github.com/web3well/bls-wallet/tree/main/contracts) ⚠️ Archived
-* [Alchemy ModularAccount](https://github.com/alchemyplatform/modular-account) ⭐ 145 | 🐛 5 | 🌐 Solidity | 📅 2026-08-06
+* [Alchemy ModularAccount](https://github.com/alchemyplatform/modular-account) ⭐ 147 | 🐛 9 | 🌐 Solidity | 📅 2026-08-06
 * [Biconomy](https://github.com/bcnmy/scw-contracts) ⭐ 135 | 🐛 0 | 🌐 TypeScript | 📅 2024-11-08
 * [Alchemy LightAccount](https://github.com/alchemyplatform/light-account/) ⭐ 116 | 🐛 5 | 🌐 Solidity | 📅 2026-08-11
 * [Candide Wallet](https://github.com/candidelabs/CandideWalletContracts) ⭐ 83 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-30
 * [Etherspot](https://github.com/etherspot/etherspot-prime-contracts) ⭐ 55 | 🐛 8 | 🌐 TypeScript | 📅 2025-04-17
-* [Openfort](https://github.com/openfort-xyz/openfort-contracts) ⭐ 36 | 🐛 2 | 🌐 Solidity | 📅 2026-11-22
+* [Openfort](https://github.com/openfort-xyz/openfort-contracts) ⭐ 36 | 🐛 3 | 🌐 Solidity | 📅 2026-12-18
 * [Forum Wallet](https://github.com/forumdaos/forum-contracts) ⭐ 20 | 🐛 0 | 🌐 Solidity | 📅 2024-08-30
 * [Patch Wallet](https://github.com/PaymagicXYZ/patch-base-account-contracts) ⭐ 15 | 🐛 1 | 🌐 Solidity | 📅 2023-10-05
-* [TrueWallet](https://github.com/TrueWallet/contracts) ⭐ 9 | 🐛 1 | 🌐 Solidity | 📅 2024-08-11
+* [TrueWallet](https://github.com/TrueWallet/contracts) ⭐ 10 | 🐛 1 | 🌐 Solidity | 📅 2024-08-11
 * [Shakespay](https://github.com/shakesco/shakesco-contracts/) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-17
 * [Kriptonio](https://kriptonio.com)
 * [Stackup](https://github.com/stackup-wallet/)
@@ -173,15 +173,15 @@
 
 ### Bundlers
 
-* [Skandha - Typescript Implementation](https://github.com/etherspot/skandha) ⭐ 613 | 🐛 14 | 🌐 TypeScript | 📅 2026-09-04 by Etherspot
+* [Skandha - Typescript Implementation](https://github.com/etherspot/skandha) ⭐ 614 | 🐛 14 | 🌐 TypeScript | 📅 2026-09-04 by Etherspot
 * [TypeScript Implementation](https://github.com/eth-infinitism/bundler) ⭐ 400 | 🐛 18 | 🌐 TypeScript | 📅 2025-06-25 by Infinitism
-* [Rundler - Rust Implementation](https://github.com/alchemyplatform/rundler/tree/main) ⭐ 391 | 🐛 53 | 🌐 Rust | 📅 2026-12-01 by Alchemy
-* [Silius - Rust Implementation](https://github.com/Vid201/silius/) ⭐ 273 | 🐛 34 | 🌐 Rust | 📅 2025-08-18 - [blog](https://hackmd.io/@Vid201/aa-bundler-rust)
+* [Rundler - Rust Implementation](https://github.com/alchemyplatform/rundler/tree/main) ⭐ 388 | 🐛 55 | 🌐 Rust | 📅 2026-12-21 by Alchemy
+* [Silius - Rust Implementation](https://github.com/Vid201/silius/) ⚠️ Archived - [blog](https://hackmd.io/@Vid201/aa-bundler-rust)
 * [Stackup - Golang Implementation](https://github.com/stackup-wallet/stackup-bundler) ⚠️ Archived by Stackup
-* [Alto - Typescript Implementation](https://github.com/pimlicolabs/alto) ⭐ 235 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-01 by Pimlico
-* [Voltaire - Python Implementation](https://github.com/candidelabs/voltaire) ⭐ 60 | 🐛 0 | 🌐 Python | 📅 2026-12-01 by Candide
-* [OKBund - Java Implementation](https://github.com/okx/OKBund) ⭐ 33 | 🐛 0 | 🌐 Java | 📅 2024-06-28 by OKX
-* [Transeptor - Typescript Implementation](https://github.com/transeptorlabs/transeptor-bundler) ⭐ 27 | 🐛 1 | 🌐 TypeScript | 📅 2026-10-26 by Transeptor Labs
+* [Alto - Typescript Implementation](https://github.com/pimlicolabs/alto) ⭐ 237 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-26 by Pimlico
+* [Voltaire - Python Implementation](https://github.com/candidelabs/voltaire) ⭐ 60 | 🐛 0 | 🌐 Python | 📅 2026-12-19 by Candide
+* [OKBund - Java Implementation](https://github.com/okx/OKBund) ⚠️ Archived by OKX
+* [Transeptor - Typescript Implementation](https://github.com/transeptorlabs/transeptor-bundler) ⭐ 27 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 by Transeptor Labs
 
 ### Paymasters
 
@@ -194,7 +194,7 @@
 
 ### Testing
 
-* [Bundler Compatibility Test Suite](https://github.com/eth-infinitism/bundler-spec-tests) ⭐ 83 | 🐛 8 | 🌐 Python | 📅 2025-05-15 by Infinitism
+* [Bundler Compatibility Test Suite](https://github.com/eth-infinitism/bundler-spec-tests) ⭐ 84 | 🐛 8 | 🌐 Python | 📅 2025-05-15 by Infinitism
 * [ERC-4337 Detector in Wake Framework](https://ackee.xyz/blog/wake-erc-4337-detector/) by Ackee Blockchain Security
 
 ### Starknet
@@ -202,7 +202,7 @@
 * [Argent account contracts on Starknet](https://github.com/argentlabs/argent-contracts-starknet) ⭐ 181 | 🐛 0 | 🌐 Cairo | 📅 2025-11-07
 * [Braavos account contracts including multisig and Hardware Signer](https://github.com/myBraavos/braavos-account-cairo) ⭐ 117 | 🐛 1 | 🌐 Python | 📅 2025-05-08
 * [Multisig wallet on StarkNet](https://github.com/eqlabs/starknet-multisig/) ⚠️ Archived
-* [Another Multisig wallet on StarkNet](https://github.com/sambarnes/cairo-multisig) ⭐ 43 | 🐛 0 | 🌐 Cairo | 📅 2022-05-28
+* [Another Multisig wallet on StarkNet](https://github.com/sambarnes/cairo-multisig) ⭐ 42 | 🐛 0 | 🌐 Cairo | 📅 2022-05-28
 * [Guildly: An implementation for having guilds for on-chain games on Starknet.](https://github.com/Guildly/contracts) ⭐ 7 | 🐛 3 | 🌐 Rust | 📅 2024-02-09
 
 ### Audits
@@ -212,7 +212,7 @@
 
 ### RPC Providers
 
-* [Account Abstraction RPC Providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers#account-abstraction-rpc-providers) ⭐ 917 | 🐛 1,372 | 📅 2025-08-28
+* [Account Abstraction RPC Providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers#account-abstraction-rpc-providers) ⭐ 918 | 🐛 1,404 | 📅 2025-08-28
 
 ### L2 Integration API
 
@@ -224,8 +224,8 @@
 
 ### Misc
 
-* [Example custom compressor for UserOperations](https://github.com/ethereum/research/blob/master/rollup_compression/4844_compress_complex.py) ⭐ 1,930 | 🐛 61 | 🌐 Python | 📅 2025-10-18
-  * [Example compression dictionary](https://github.com/ethereum/research/blob/master/rollup_compression/dicts.py) ⭐ 1,930 | 🐛 61 | 🌐 Python | 📅 2025-10-18
+* [Example custom compressor for UserOperations](https://github.com/ethereum/research/blob/master/rollup_compression/4844_compress_complex.py) ⭐ 1,927 | 🐛 61 | 🌐 Python | 📅 2025-10-18
+  * [Example compression dictionary](https://github.com/ethereum/research/blob/master/rollup_compression/dicts.py) ⭐ 1,927 | 🐛 61 | 🌐 Python | 📅 2025-10-18
 * [WAX Fee Calculator](https://andrewmorris.io/wax-fee-calculator/)
 
 # Projects
@@ -315,4 +315,4 @@ Projects using Account Abstraction (or variations of AA) in alphabetical order.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-30._

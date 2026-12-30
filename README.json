@@ -70,7 +70,7 @@
                 "id": 337806885,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T08:17:45Z",
+                "last_commit": "2026-12-23T20:24:00Z",
                 "open_issues": 83,
                 "owner": "safe-global",
                 "repo": "safe-core-sdk",
@@ -100,11 +100,11 @@
                 "id": 642965459,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-12-01T23:13:06Z",
-                "open_issues": 161,
+                "last_commit": "2026-12-05T12:52:47Z",
+                "open_issues": 159,
                 "owner": "alchemyplatform",
                 "repo": "aa-sdk",
-                "stars": 324,
+                "stars": 325,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -152,7 +152,7 @@
                 "open_issues": 8,
                 "owner": "etherspot",
                 "repo": "etherspot-prime-sdk",
-                "stars": 128,
+                "stars": 127,
                 "topics": [
                   "account-abstraction"
                 ]
@@ -172,7 +172,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2024-10-11T14:27:41Z",
-                "open_issues": 8,
+                "open_issues": 7,
                 "owner": "bcnmy",
                 "repo": "biconomy-client-sdk",
                 "stars": 86,
@@ -192,11 +192,11 @@
                 "id": 488170638,
                 "language": "Solidity",
                 "license": null,
-                "last_commit": "2025-09-12T12:46:29Z",
+                "last_commit": "2026-12-24T14:56:00Z",
                 "open_issues": 1,
                 "owner": "AmbireTech",
                 "repo": "signature-validator",
-                "stars": 68,
+                "stars": 70,
                 "topics": [
                   "eip1271",
                   "eip6492",
@@ -226,7 +226,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-12-01T09:38:20Z",
-                "open_issues": 39,
+                "open_issues": 40,
                 "owner": "zerodevapp",
                 "repo": "sdk",
                 "stars": 57,
@@ -330,7 +330,7 @@
                 "id": 641614498,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-12-01T18:18:31Z",
+                "last_commit": "2026-12-23T21:54:35Z",
                 "open_issues": 7,
                 "owner": "openfort-xyz",
                 "repo": "openfort-node",
@@ -445,15 +445,15 @@
               "repo_info": {
                 "archived": false,
                 "description": "Safe allows secure management of blockchain assets. ",
-                "homepage": "https://safe.global",
+                "homepage": "https://safefoundation.org",
                 "id": 102186072,
                 "language": "TypeScript",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-10-30T09:16:45Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-23T19:29:59Z",
+                "open_issues": 26,
                 "owner": "safe-fndn",
                 "repo": "safe-smart-account",
-                "stars": 2194,
+                "stars": 2203,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -475,10 +475,10 @@
                 "language": "TypeScript",
                 "license": "GPL-3.0",
                 "last_commit": "2026-01-25T19:41:37Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "eth-infinitism",
                 "repo": "account-abstraction",
-                "stars": 1943,
+                "stars": 1947,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -499,7 +499,7 @@
                 "open_issues": 13,
                 "owner": "Elytro-eth",
                 "repo": "soul-wallet-contract",
-                "stars": 286,
+                "stars": 287,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -516,11 +516,11 @@
                 "id": 616475000,
                 "language": "Solidity",
                 "license": null,
-                "last_commit": "2026-10-05T23:33:24Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-05T07:39:10Z",
+                "open_issues": 4,
                 "owner": "zerodevapp",
                 "repo": "kernel",
-                "stars": 261,
+                "stars": 263,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -537,11 +537,11 @@
                 "id": 437601831,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-02T11:54:20Z",
+                "last_commit": "2026-12-29T11:53:27Z",
                 "open_issues": 8,
                 "owner": "AmbireTech",
                 "repo": "wallet",
-                "stars": 245,
+                "stars": 249,
                 "topics": [
                   "aave",
                   "account-abstraction",
@@ -578,7 +578,7 @@
                 "open_issues": 0,
                 "owner": "getwax",
                 "repo": "bls-wallet",
-                "stars": 175,
+                "stars": 176,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -596,10 +596,10 @@
                 "language": "Solidity",
                 "license": "GPL-3.0",
                 "last_commit": "2026-08-06T22:43:24Z",
-                "open_issues": 5,
+                "open_issues": 9,
                 "owner": "alchemyplatform",
                 "repo": "modular-account",
-                "stars": 145,
+                "stars": 147,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -705,8 +705,8 @@
                 "id": 633913325,
                 "language": "Solidity",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-22T11:02:26Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-18T02:15:59Z",
+                "open_issues": 3,
                 "owner": "openfort-xyz",
                 "repo": "openfort-contracts",
                 "stars": 36,
@@ -784,7 +784,7 @@
                 "open_issues": 1,
                 "owner": "TrueWallet",
                 "repo": "contracts",
-                "stars": 9,
+                "stars": 10,
                 "topics": [
                   "account-abstraction",
                   "blockchain",
@@ -845,7 +845,7 @@
                 "open_issues": 14,
                 "owner": "etherspot",
                 "repo": "skandha",
-                "stars": 613,
+                "stars": 614,
                 "topics": [
                   "account-abstraction",
                   "bundler",
@@ -891,11 +891,11 @@
                 "id": 597939974,
                 "language": "Rust",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-12-01T20:44:12Z",
-                "open_issues": 53,
+                "last_commit": "2026-12-21T20:47:15Z",
+                "open_issues": 55,
                 "owner": "alchemyplatform",
                 "repo": "rundler",
-                "stars": 391,
+                "stars": 388,
                 "topics": [
                   "erc4337",
                   "ethereum",
@@ -910,13 +910,13 @@
               "description": "blog",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "ERC-4337 (Account Abstraction) - modular and efficient bundler implementation in Rust.",
                 "homepage": "http://silius.rs/",
                 "id": 555758437,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2025-08-18T21:35:10Z",
+                "last_commit": "2026-12-24T10:44:25Z",
                 "open_issues": 34,
                 "owner": "silius-rs",
                 "repo": "silius",
@@ -974,11 +974,11 @@
                 "id": 625811453,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T19:25:28Z",
-                "open_issues": 40,
+                "last_commit": "2026-12-26T03:36:00Z",
+                "open_issues": 44,
                 "owner": "pimlicolabs",
                 "repo": "alto",
-                "stars": 235,
+                "stars": 237,
                 "topics": [
                   "erc4337",
                   "ethereum"
@@ -993,12 +993,12 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Account Abstraction Bundler written in Python & Rust - ERC-4337",
+                "description": "Account Abstraction Bundler written in Python - ERC-4337",
                 "homepage": "https://docs.candide.dev/wallet/bundler/erc-4337-intro",
                 "id": 601415811,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-12-01T07:09:52Z",
+                "last_commit": "2026-12-19T21:41:33Z",
                 "open_issues": 0,
                 "owner": "candidelabs",
                 "repo": "voltaire",
@@ -1017,7 +1017,7 @@
               "description": "by OKX",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": null,
                 "homepage": null,
                 "id": 724077044,
@@ -1044,8 +1044,8 @@
                 "id": 625661547,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-26T22:53:43Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T11:00:08Z",
+                "open_issues": 2,
                 "owner": "transeptorlabs",
                 "repo": "transeptor-bundler",
                 "stars": 27,
@@ -1195,7 +1195,7 @@
                 "open_issues": 8,
                 "owner": "eth-infinitism",
                 "repo": "bundler-spec-tests",
-                "stars": 83,
+                "stars": 84,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -1302,7 +1302,7 @@
                 "open_issues": 0,
                 "owner": "sambarnes",
                 "repo": "cairo-multisig",
-                "stars": 43,
+                "stars": 42,
                 "topics": [
                   "cairo",
                   "cairo-lang",
@@ -1354,10 +1354,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-08-28T14:42:04Z",
-                "open_issues": 1372,
+                "open_issues": 1404,
                 "owner": "arddluma",
                 "repo": "awesome-list-rpc-nodes-providers",
-                "stars": 917,
+                "stars": 918,
                 "topics": [
                   "account-abstraction",
                   "avalanche",
@@ -1444,7 +1444,7 @@
                     "open_issues": 61,
                     "owner": "ethereum",
                     "repo": "research",
-                    "stars": 1930,
+                    "stars": 1927,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:59:54.575Z"
@@ -1461,7 +1461,7 @@
                 "open_issues": 61,
                 "owner": "ethereum",
                 "repo": "research",
-                "stars": 1930,
+                "stars": 1927,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:59:54.575Z"
@@ -1476,7 +1476,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:17:27.618Z",
+    "last_updated": "2026-12-30T04:01:37.438Z",
     "original_repository_info": {
       "archived": false,
       "description": "📖 A curated list of resources dedicated to Account Abstraction (EIP-4337)",
@@ -1485,10 +1485,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-06-09T22:38:44Z",
-      "open_issues": 879,
+      "open_issues": 911,
       "owner": "4337Mafia",
       "repo": "awesome-account-abstraction",
-      "stars": 1024,
+      "stars": 1026,
       "topics": [
         "account-abstraction",
         "awesome",
