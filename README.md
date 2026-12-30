@@ -151,8 +151,8 @@
 
 ### Smart Contracts (EVM)
 
-* [Safe](https://github.com/safe-global/safe-contracts/) ⭐ 2,203 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-23
-* [Infinitism](https://github.com/eth-infinitism/account-abstraction) ⭐ 1,947 | 🐛 12 | 🌐 TypeScript | 📅 2026-01-25
+* [Safe](https://github.com/safe-global/safe-contracts/) ⭐ 2,203 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-30
+* [Infinitism](https://github.com/eth-infinitism/account-abstraction) ⭐ 1,948 | 🐛 12 | 🌐 TypeScript | 📅 2026-01-25
 * [Soul Wallet](https://github.com/proofofsoulprotocol/soul-wallet-contract) ⚠️ Archived
 * [ZeroDev (Kernel)](https://github.com/zerodevapp/kernel) ⭐ 263 | 🐛 4 | 🌐 Solidity | 📅 2026-12-05
 * [Ambire Wallet](https://github.com/AmbireTech/wallet/tree/development/contracts) ⭐ 249 | 🐛 8 | 🌐 JavaScript | 📅 2026-12-29
@@ -178,7 +178,7 @@
 * [Rundler - Rust Implementation](https://github.com/alchemyplatform/rundler/tree/main) ⭐ 388 | 🐛 55 | 🌐 Rust | 📅 2026-12-21 by Alchemy
 * [Silius - Rust Implementation](https://github.com/Vid201/silius/) ⚠️ Archived - [blog](https://hackmd.io/@Vid201/aa-bundler-rust)
 * [Stackup - Golang Implementation](https://github.com/stackup-wallet/stackup-bundler) ⚠️ Archived by Stackup
-* [Alto - Typescript Implementation](https://github.com/pimlicolabs/alto) ⭐ 237 | 🐛 44 | 🌐 TypeScript | 📅 2026-12-26 by Pimlico
+* [Alto - Typescript Implementation](https://github.com/pimlicolabs/alto) ⭐ 237 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-30 by Pimlico
 * [Voltaire - Python Implementation](https://github.com/candidelabs/voltaire) ⭐ 60 | 🐛 0 | 🌐 Python | 📅 2026-12-19 by Candide
 * [OKBund - Java Implementation](https://github.com/okx/OKBund) ⚠️ Archived by OKX
 * [Transeptor - Typescript Implementation](https://github.com/transeptorlabs/transeptor-bundler) ⭐ 27 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 by Transeptor Labs
@@ -194,7 +194,7 @@
 
 ### Testing
 
-* [Bundler Compatibility Test Suite](https://github.com/eth-infinitism/bundler-spec-tests) ⭐ 84 | 🐛 8 | 🌐 Python | 📅 2025-05-15 by Infinitism
+* [Bundler Compatibility Test Suite](https://github.com/eth-infinitism/bundler-spec-tests) ⭐ 85 | 🐛 8 | 🌐 Python | 📅 2025-05-15 by Infinitism
 * [ERC-4337 Detector in Wake Framework](https://ackee.xyz/blog/wake-erc-4337-detector/) by Ackee Blockchain Security
 
 ### Starknet
@@ -212,7 +212,7 @@
 
 ### RPC Providers
 
-* [Account Abstraction RPC Providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers#account-abstraction-rpc-providers) ⭐ 918 | 🐛 1,404 | 📅 2025-08-28
+* [Account Abstraction RPC Providers](https://github.com/arddluma/awesome-list-rpc-nodes-providers#account-abstraction-rpc-providers) ⭐ 918 | 🐛 1,405 | 📅 2025-08-28
 
 ### L2 Integration API
 
